@@ -5,7 +5,7 @@ import react from "@vitejs/plugin-react";
 const pages = ["index", "login", "signup", "admin", "blog", "blog-post"];
 
 export default defineConfig({
-  base: "/Anas-portfolio/",
+  base: "/react-portfolio/",
   plugins: [react()],
   build: {
     assetsInlineLimit: 0,
