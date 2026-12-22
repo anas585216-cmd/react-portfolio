@@ -652,6 +652,57 @@ section:not(.home) {
 
 
 /* =========================================
+   EDUCATION & EXPERIENCE
+========================================= */
+
+.education-experience {
+    background: #eef7ff;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    padding: 26px;
+    border: 1px solid #dbe5ef;
+    border-left: 4px solid #1688f5;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.experience-label {
+    color: #1688f5;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.experience-card h3 {
+    margin: 8px 0;
+    color: #10294a;
+    font-size: 1.25rem;
+}
+
+.experience-card p {
+    color: #62768c;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 700px) {
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================
    PROJECTS
 ========================================= */
 
@@ -809,6 +860,9 @@ section:not(.home) {
     cursor: pointer;
 
     transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .project-btn:hover {
@@ -869,6 +923,97 @@ body:has(#blog:target) > header { display: none; }
 .blog-page-section .footer-note { grid-column: 1; color: #d8d0eb; font-size: 0.62rem; }
 .blog-socials { grid-column: 2; grid-row: 1 / span 2; display: flex; align-items: center; gap: 12px; }
 .blog-socials a { color: #fff; font-size: 0.85rem; }
+
+/* =========================================
+   BLOG ARTICLE
+========================================= */
+
+.blog-post-page {
+    min-height: 100vh;
+    padding: 48px 20px;
+    background: #100524;
+    color: #f6f0ff;
+}
+
+.blog-post-shell {
+    width: min(100%, 820px);
+    margin: 0 auto;
+}
+
+.blog-post-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    color: #c778ee;
+    font-weight: 700;
+}
+
+.blog-post-heading {
+    margin-bottom: 24px;
+}
+
+.blog-post-category {
+    margin-bottom: 8px;
+    color: #8df3ef;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.blog-post-heading h1 {
+    margin-bottom: 10px;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    line-height: 1.15;
+}
+
+.blog-post-date,
+.blog-post-state {
+    color: #d8d0eb;
+}
+
+.blog-post-image {
+    display: block;
+    width: 100%;
+    max-height: 440px;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.blog-post-excerpt {
+    margin-bottom: 22px;
+    color: #d8d0eb;
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.blog-post-content {
+    color: #f3edf9;
+    font-size: 1rem;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.blog-post-content > * + * {
+    margin-top: 1em;
+}
+
+.blog-post-content a {
+    color: #8df3ef;
+    text-decoration: underline;
+}
+
+.blog-post-content ul,
+.blog-post-content ol {
+    padding-left: 1.5em;
+}
+
+.blog-post-content blockquote {
+    padding-left: 1em;
+    border-left: 3px solid #c778ee;
+    color: #d8d0eb;
+}
 
 @media (max-width: 400px) {
     section.portfolio-blog-section { padding-right: 10px; padding-left: 10px; }
@@ -1332,7 +1477,7 @@ footer p {
 
 .social-actions {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 18px;
 }
 
@@ -1368,11 +1513,6 @@ footer p {
     color: #fff;
     font-size: 0.9rem;
     font-weight: 800;
-}
-
-.github-btn i {
-    font-size: 1.6rem;
-    color: #111;
 }
 
 .legal-copy {
@@ -1576,7 +1716,7 @@ footer p {
 
 .social-actions {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 18px;
 }
 
@@ -1612,11 +1752,6 @@ footer p {
     color: #fff;
     font-size: 0.9rem;
     font-weight: 800;
-}
-
-.github-btn i {
-    font-size: 1.6rem;
-    color: #111;
 }
 
 @media (max-width: 640px) {

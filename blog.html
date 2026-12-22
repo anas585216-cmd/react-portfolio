@@ -3,9 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="refresh" content="0;url=index.html#blog" />
-    <title>Anas Blog | Redirecting</title>
-    <script>window.location.replace("index.html#blog");</script>
+    <title>Anas Blog | Latest Posts</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
@@ -302,55 +300,7 @@
     </style>
   </head>
   <body>
-    <div class="blog-shell">
-      <header class="blog-header">
-        <div class="brand">
-          <span class="brand-mark">A</span>
-          <span>Anas Blog</span>
-        </div>
-
-        <nav class="nav" aria-label="Main navigation">
-          <a href="index.html#home">Home</a>
-          <a href="index.html#about">About</a>
-          <a href="index.html#blog">Blog</a>
-          <a href="index.html#contact">Contact</a>
-        </nav>
-      </header>
-
-      <main class="page-body">
-        <section class="hero">
-          <h1 class="page-title">My Blog</h1>
-          <p class="subtitle">Ideas, Thoughts &amp; Technology</p>
-          <a href="#posts" class="explore-btn">
-            <span>Explore Articles</span>
-            <span class="arrow"><i class="fa-solid fa-arrow-right"></i></span>
-          </a>
-        </section>
-
-        <h2 class="section-head" id="posts">Latest Posts</h2>
-
-        <div class="post-grid" id="blogPostGrid" aria-live="polite">
-          <p class="feed-empty">Loading articles...</p>
-        </div>
-      </main>
-
-      <footer class="blog-footer">
-        <div class="footer-brand">
-          <span class="brand-mark">A</span>
-          <span>Anas Blog</span>
-        </div>
-
-        <div class="footer-note">Better ideas. Bigger Dreams</div>
-
-        <div class="socials" aria-label="Social links">
-          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#"><i class="fa-solid fa-envelope"></i></a>
-        </div>
-      </footer>
-    </div>
-    <script type="module" src="firebase-data.js"></script>
+    <div id="root"></div>
+    <script type="module" src="./src/main.jsx"></script>
   </body>
 </html>

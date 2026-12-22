@@ -1,0 +1,81 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1467 >>
+stream
+BT
+/F2 24 Tf
+50 746 Td
+/F2 24 Tf (Anas Musa) Tj
+0 -20 Td
+/F1 11 Tf (Web Developer | Rwanda) Tj
+0 -22 Td
+/F1 10 Tf (anas585216@gmail.com | +250 793 898 401) Tj
+0 -23 Td
+/F2 13 Tf (PROFILE) Tj
+0 -15 Td
+/F1 10 Tf (Motivated web developer focused on responsive, user-friendly websites.) Tj
+0 -21 Td
+/F1 10 Tf (Continuously building practical skills through independent learning and projects.) Tj
+0 -23 Td
+/F2 13 Tf (SKILLS) Tj
+0 -15 Td
+/F1 10 Tf (HTML, CSS, JavaScript, Bootstrap, Git/GitHub, responsive design, problem solving) Tj
+0 -23 Td
+/F2 13 Tf (EDUCATION) Tj
+0 -15 Td
+/F2 10 Tf (Self-directed Web Development | Ongoing) Tj
+0 -21 Td
+/F1 10 Tf (Practical learning in web fundamentals, responsive design, JavaScript, and version control.) Tj
+0 -23 Td
+/F2 13 Tf (EXPERIENCE) Tj
+0 -15 Td
+/F2 10 Tf (Independent Web Developer | Personal projects) Tj
+0 -21 Td
+/F1 10 Tf (Building websites and browser applications through hands-on practice.) Tj
+0 -23 Td
+/F2 13 Tf (SELECTED PROJECTS) Tj
+0 -15 Td
+/F1 10 Tf (Personal Portfolio - Responsive portfolio with Firebase blog and contact form.) Tj
+0 -14 Td
+/F1 9 Tf (github.com/anas585216-cmd/Anas-portfolio) Tj
+0 -15 Td
+/F1 10 Tf (Calculator Web App - Interactive calculator built with HTML, CSS, and JavaScript.) Tj
+0 -14 Td
+/F1 9 Tf (github.com/anas585216-cmd/calculator-app-main--1-) Tj
+0 -15 Td
+/F1 10 Tf (Shopping Cart App - Product cart interface project.) Tj
+0 -14 Td
+/F1 9 Tf (github.com/anas585216-cmd/cart-main) Tj
+ET
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1915
+%%EOF
